@@ -39,7 +39,7 @@ for (const [slug, audiencia] of Object.entries(ENCUESTAS)) {
       assert.match(page, /input type="radio" name="recomendacion" value="0" required/);
       assert.equal((page.match(/name="recomendacion"/g) || []).length, 11);
     }
-    assert.match(page, /data-cierre="2026-12-01T00:00:00-05:00"/);
+    assert.match(page, /data-cierre="2026-12-11T00:00:00-05:00"/);
     assert.match(page, /id="encuestaCerrada"[^>]*hidden/);
     assert.match(page, new RegExp(`<body class="encuesta tema-${audiencia}">`));
     assert.match(page, /src="\.\.\/\.\.\/js\/encuestas\.js\?v=\d+"/);
